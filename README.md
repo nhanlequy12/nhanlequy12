@@ -1,21 +1,21 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:1e3a8a,100:0ea5e9&height=220&section=header&text=L%C3%AA%20Qu%C3%BD%20Nh%C3%A2n&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Ho%20Chi%20Minh%20City&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Lê Quý Nhân — AI Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1917,50:8f3f22,100:d97757&height=220&section=header&text=L%C3%AA%20Qu%C3%BD%20Nh%C3%A2n&fontSize=52&fontColor=faf8f3&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Ho%20Chi%20Minh%20City&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Lê Quý Nhân — AI Engineer" />
 
 <div align="center">
 
 <a href="https://nhanlequy12.github.io/Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=I+turn+research+papers+into+products.;Diffusion+models+%C2%B7+RAG+%C2%B7+LLM+agents;MLOps+that+keeps+them+running.;CS+%40+UIT+%E2%80%93+VNUHCM" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=D97757&center=true&vCenter=true&width=640&lines=I+turn+research+papers+into+products.;Diffusion+models+%C2%B7+RAG+%C2%B7+LLM+agents;MLOps+that+keeps+them+running.;CS+%40+UIT+%E2%80%93+VNUHCM" alt="Typing intro" />
 </a>
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nhanlequy12.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://nhanlequy12.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nhanlequy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nhanlequy/)
-[![Email](https://img.shields.io/badge/Email-nhan.lequy12%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nhan.lequy12@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nhanlequy12.github.io-ad4e2c?style=for-the-badge&logo=githubpages&logoColor=white)](https://nhanlequy12.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nhanlequy-8f3f22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nhanlequy/)
+[![Email](https://img.shields.io/badge/Email-nhan.lequy12%40gmail.com-1b1917?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nhan.lequy12@gmail.com)
 
-![Open to work](https://img.shields.io/badge/status-open%20to%20work-22c55e?style=flat-square)
-![Location](https://img.shields.io/badge/based%20in-HCMC%2C%20Vietnam-64748b?style=flat-square)
-![TOEIC](https://img.shields.io/badge/TOEIC-820-64748b?style=flat-square)
+![Open to work](https://img.shields.io/badge/status-open%20to%20work-ad4e2c?style=flat-square&labelColor=1b1917)
+![Location](https://img.shields.io/badge/based%20in-HCMC%2C%20Vietnam-26231f?style=flat-square&labelColor=1b1917)
+![TOEIC](https://img.shields.io/badge/TOEIC-820-26231f?style=flat-square&labelColor=1b1917)
 
 </div>
 
@@ -48,10 +48,10 @@ Turned the StableVITON research setup into a **load-once, run-many FastAPI servi
 
 **Beat the StableVITON baseline:** FID −47.27 · LPIPS −0.026 · KID −0.020
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SAM](https://img.shields.io/badge/SAM-+DINO-6366f1?style=flat-square)
-![Diffusion](https://img.shields.io/badge/Latent-Diffusion-a855f7?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-26231f?style=flat-square&labelColor=1b1917&logo=pytorch&logoColor=e08a6c)
+![FastAPI](https://img.shields.io/badge/FastAPI-26231f?style=flat-square&labelColor=1b1917&logo=fastapi&logoColor=e08a6c)
+![SAM](https://img.shields.io/badge/SAM-+DINO-26231f?style=flat-square&labelColor=1b1917)
+![Diffusion](https://img.shields.io/badge/Latent-Diffusion-26231f?style=flat-square&labelColor=1b1917)
 
 </td>
 <td width="50%" valign="top">
@@ -59,11 +59,11 @@ Turned the StableVITON research setup into a **load-once, run-many FastAPI servi
 ### 🧾 [AI Smart Invoice Platform](https://github.com/nhanlequy12/InvoicesExtraction)
 Document AI + accounting automation for **Vietnamese e-invoices** (Decree 123/2020, Circular 78/2021). XML invoices get signature verification; PDFs and scans go through OCR, layout/table detection and field extraction, then a rules + anomaly + confidence engine decides *approve* or *review*.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![PaddleOCR](https://img.shields.io/badge/PaddleOCR-LayoutLM-0062B0?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-26231f?style=flat-square&labelColor=1b1917&logo=fastapi&logoColor=e08a6c)
+![Celery](https://img.shields.io/badge/Celery-26231f?style=flat-square&labelColor=1b1917&logo=celery&logoColor=e08a6c)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26231f?style=flat-square&labelColor=1b1917&logo=postgresql&logoColor=e08a6c)
+![Redis](https://img.shields.io/badge/Redis-26231f?style=flat-square&labelColor=1b1917&logo=redis&logoColor=e08a6c)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-LayoutLM-26231f?style=flat-square&labelColor=1b1917)
 
 </td>
 </tr>
@@ -73,10 +73,10 @@ Document AI + accounting automation for **Vietnamese e-invoices** (Decree 123/20
 ### 🏢 [Agent Office](https://github.com/nhanlequy12/AgeCo)
 A **pixel-art office that visualizes every AI coding agent running on your machine**. Each Claude Code session, subagent and Codex CLI session is an employee at a desk: hover to see what it's editing, watch subagents hand in work, get pinged when one needs approval. Async hooks, secret redaction, Gantt view, cost meter, replay. Holds ~95–100 FPS with 50 agents.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
-![Canvas](https://img.shields.io/badge/Canvas-pixel%20art-f97316?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-tests-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-26231f?style=flat-square&labelColor=1b1917&logo=nodedotjs&logoColor=e08a6c)
+![WebSocket](https://img.shields.io/badge/WebSocket-26231f?style=flat-square&labelColor=1b1917)
+![Canvas](https://img.shields.io/badge/Canvas-pixel%20art-26231f?style=flat-square&labelColor=1b1917)
+![Playwright](https://img.shields.io/badge/Playwright-tests-26231f?style=flat-square&labelColor=1b1917&logo=playwright&logoColor=e08a6c)
 
 </td>
 <td width="50%" valign="top">
@@ -88,10 +88,10 @@ One natural-language message in Teams sends Outlook emails, assigns tasks, sched
 
 **~40% less time drafting plans**
 
-![Azure](https://img.shields.io/badge/Azure%20Bot%20Service-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-server-111827?style=flat-square)
-![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![M365](https://img.shields.io/badge/Microsoft%20365-Graph%20API-0078D4?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure%20Bot%20Service-26231f?style=flat-square&labelColor=1b1917&logo=microsoftazure&logoColor=e08a6c)
+![MCP](https://img.shields.io/badge/MCP-server-26231f?style=flat-square&labelColor=1b1917)
+![Claude](https://img.shields.io/badge/Claude%20Code-26231f?style=flat-square&labelColor=1b1917&logo=claude&logoColor=e08a6c)
+![M365](https://img.shields.io/badge/Microsoft%20365-Graph%20API-26231f?style=flat-square&labelColor=1b1917)
 
 </td>
 </tr>
@@ -175,22 +175,22 @@ Python · FFmpeg
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark" alt="AI ML" />
   <br/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-26231f?style=flat-square&labelColor=1b1917&logo=langchain&logoColor=e08a6c" />
+  <img src="https://img.shields.io/badge/LangGraph-26231f?style=flat-square&labelColor=1b1917&logo=langgraph&logoColor=e08a6c" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-26231f?style=flat-square&labelColor=1b1917&logo=huggingface&logoColor=e08a6c" />
+  <img src="https://img.shields.io/badge/Pinecone-26231f?style=flat-square&labelColor=1b1917" />
+  <img src="https://img.shields.io/badge/MCP-26231f?style=flat-square&labelColor=1b1917" />
+  <img src="https://img.shields.io/badge/Claude%20Code-26231f?style=flat-square&labelColor=1b1917&logo=claude&logoColor=e08a6c" />
 </p>
 
 <p align="center"><b>Backend · MLOps · Data</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,docker,postgres,mongodb,redis,firebase,prometheus,grafana&theme=dark" alt="Backend MLOps" />
   <br/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/MLflow-26231f?style=flat-square&labelColor=1b1917&logo=mlflow&logoColor=e08a6c" />
+  <img src="https://img.shields.io/badge/DVC-26231f?style=flat-square&labelColor=1b1917&logo=dvc&logoColor=e08a6c" />
+  <img src="https://img.shields.io/badge/Celery-26231f?style=flat-square&labelColor=1b1917&logo=celery&logoColor=e08a6c" />
+  <img src="https://img.shields.io/badge/Loki-26231f?style=flat-square&labelColor=1b1917&logo=grafana&logoColor=e08a6c" />
 </p>
 
 <p align="center"><b>Frontend · Cloud · Tools</b></p>
@@ -218,4 +218,4 @@ Integrated a custom Vehicle HAL (VHAL) service into the Android Open Source Proj
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,45:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d97757,50:8f3f22,100:1b1917&height=120&section=footer" width="100%" alt="" />
