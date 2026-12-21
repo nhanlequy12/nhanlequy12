@@ -18,6 +18,8 @@
 <a href="https://github.com/nhanlequy12/InvoicesExtraction"><img src="assets/work-invoice.svg" width="49%" alt="AI Smart Invoice Platform" /></a>
 <a href="https://github.com/nhanlequy12/AgeCo"><img src="assets/work-agent-office.svg" width="49%" alt="Agent Office" /></a>
 <img src="assets/work-teams.svg" width="49%" alt="AI Assistant on Microsoft Teams (internal project)" />
+<a href="https://github.com/NahwngLe/Infobot"><img src="assets/work-infobot.svg" width="49%" alt="Infobot: RAG and quiz generation platform" /></a>
+<a href="https://github.com/NahwngLe/mlflow-network-anomaly-cicids2017"><img src="assets/work-anomaly.svg" width="49%" alt="Network Anomaly Detection with MLflow" /></a>
 
 <img src="assets/title-fun.svg" width="100%" alt="Things I built for fun" />
 
