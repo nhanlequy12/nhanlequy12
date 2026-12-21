@@ -209,9 +209,6 @@ Integrated a custom Vehicle HAL (VHAL) service into the Android Open Source Proj
 
 ---
 
-## 🔁 Previous account
-
-Earlier repositories and contributions live at **[@NahwngLe](https://github.com/NahwngLe)**. This account is where new work happens.
 
 <div align="center">
 
